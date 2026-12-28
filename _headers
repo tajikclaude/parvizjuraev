@@ -1,6 +1,0 @@
-/g/*
-  Cache-Control: public, max-age=604800
-/f/*
-  Cache-Control: public, max-age=31536000
-/*
-  X-Content-Type-Options: nosniff
